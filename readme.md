@@ -445,6 +445,8 @@ Self-Hostable:
 [Vectiler]: https://www.halfmaps.io/3d-map-exporter
 
 
+- [SnapSTL Studio](https://stylefuse.top/stl/) - Browser parametric 3D printing STL generator (Gridfinity bins, Bambu Lab AMS holders, Skadis pegboards, custom brackets) backed by the open-source [moonbit-snapstl](https://github.com/Tomsabay/moonbit-snapstl) watertight 2-manifold CSG Wasm kernel.
+
 ## On Demand 3D Printing Services
 
 - [3D Hubs]

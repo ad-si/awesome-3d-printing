@@ -391,6 +391,7 @@ Self-Hostable:
 - [3D Box Generator] - Webapp to generate STL files for boxes of custom size.
 - [3D MakerBench] - Browser-based generators for STL files such as lithophanes, cookie cutters, Gridfinity bins and gears.
 - [3D Print Estimation Studio] - Webapp to estimate 3D print time, filament weight, and material cost from 3D models.
+- [Almighty] - Browser-based 3D file converter and viewer for STL, 3MF, GLB, FBX, OBJ, and USDZ (local processing, no signup), plus AI text and photo-to-3D Studio with STL export.
 - [BotQueue] - Control your 3D printers over the internet.
 - [Clara.io] - Cloud-based 3D modeling, animation and rendering.
 - [Filament Price Tracker] - Tracks 3D printing filament prices and price history.
@@ -419,6 +420,7 @@ Self-Hostable:
 [3D Box Generator]: https://github.com/javisperez/box-stl-generator
 [3D MakerBench]: https://3dmakerbench.com
 [3D Print Estimation Studio]: https://thom-x.github.io/3DPrinEstimation
+[Almighty]: https://almighty.you/tools
 [BotQueue]: https://github.com/Hoektronics/BotQueue
 [Clara.io]: https://clara.io
 [Filament Price Tracker]: https://filamentpricetracker.com

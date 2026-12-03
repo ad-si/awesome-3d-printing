@@ -151,6 +151,7 @@ A curated list of awesome 3D printing resources.
 - [SOMA] - Desktop app for designing parametric CadQuery models with an AI coding agent, with live 3D preview and STL/STEP export. (open source)
 - [Tinkercad] - Browser based free app for 3D design, electronics, and coding.
 - [Truck] - Rust based CAD Kernel.
+- [TrueDraft CAD] - Open-source browser 2D/3D architectural floor plan CAD that exports watertight, scale-accurate FDM 3D-printable .STL building models (1:50 to 1:200, auto wall-thickness clamping, split-by-floor plates).
 
 [AutoCAD]: https://www.autodesk.com/products/autocad/overview
 [Autodesk Fusion 360]: https://www.autodesk.com/products/fusion-360/personal
@@ -176,6 +177,7 @@ A curated list of awesome 3D printing resources.
 [SOMA]: https://github.com/Kai-Jungsthoefel/SOMA
 [Tinkercad]: https://www.tinkercad.com
 [Truck]: https://github.com/ricosjp/truck
+[TrueDraft CAD]: https://github.com/truedraftcad/truedraft-cad
 
 ## Control Software
 

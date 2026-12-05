@@ -292,7 +292,8 @@ Convert 3D models into G-Code.
 - [OrcaSlicer] - Slicer forked from [PrusaSlicer] and [BambuStudio].
 - [PolyCut] - Converts SVGs and images into G-Code to use a 3D printer
     as a vinyl cutter, pen plotter, or engraver. (open source)
-- [PrusaSlicer] - Slicer specific to Prusa Printers.
+- [PrusaSlicer] - Open-source slicer based on Slic3r for FDM and mSLA printers
+    from Prusa and other manufacturers.
 - [Slic3r] - Open source 3D printing toolbox.
 - [Strecs3D] - Generate optimized infill based on structural analysis.
 

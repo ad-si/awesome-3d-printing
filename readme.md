@@ -176,6 +176,7 @@ A curated list of awesome 3D printing resources.
 [SOMA]: https://github.com/Kai-Jungsthoefel/SOMA
 [Tinkercad]: https://www.tinkercad.com
 [Truck]: https://github.com/ricosjp/truck
+- [Benchwright](https://github.com/ungabungamd-pixel/benchwright) - Open-source tool that turns a one-sentence project description into printable parts (CadQuery, STEP/STL) plus the parts list, wiring and firmware, using a local AI model for planning and engineering calculators for every dimension.
 
 ## Control Software
 

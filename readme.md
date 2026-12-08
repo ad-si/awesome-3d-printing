@@ -371,6 +371,7 @@ Self-Hostable:
 [MakerRoad]: https://www.makeroad.com/
 [Makerworld]: https://makerworld.com/en
 [MakerRepo]: https://makerrepo.com
+[Mint Free 3D Models]: https://mint.gg/free-3d-models
 [Manyfold]: https://github.com/manyfold3d/manyfold
 [PrintStash]: https://www.printstash.org/en/
 [MyMiniFactory]: https://www.myminifactory.com/

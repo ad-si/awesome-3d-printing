@@ -341,6 +341,7 @@ Independent:
 - [Free3D] - Free and premium 3D models.
 - [GrabCAD]
 - [MakerRepo] - Git-based platform to share and collaborate on parametric CAD models.
+- [Mint Free 3D Models] - ~5,470 free CC0 1.0 3D GLB models across 38 categories with no account required, plus AI 3D model generation.
 - [MyMiniFactory] - 3D print files for tabletop gaming, toys, gadgets.
 - [Pinshape] - Find, share and sell 3D print files.
 - [PrintPal] - Model-sharing + marketplace + AI tool + manufacturing platform.

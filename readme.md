@@ -129,6 +129,9 @@ A curated list of awesome 3D printing resources.
 - [CaDoodle] - Offline drag-and-drop CAD app for Windows, macOS, Linux,
     and ChromeOS with boolean operations and STL, SVG, and OBJ export.
     (open source)
+- [CADProps Viewer] - Offline Windows viewer for native CATIA, NX, Creo, SolidWorks,
+    Inventor and Solid Edge files, plus STEP, IGES, STL, DXF and G-code; measures
+    13 B-Rep properties and exports STEP, IGES and STL. (freemium)
 - [DeclaraCAD] - 3D CAD tool using Python. (open source)
 - [FluidCAD] - Browser based CAD tool that describes the 3D model
     with JavaScript. (open source)
@@ -159,6 +162,7 @@ A curated list of awesome 3D printing resources.
 [build123d]: https://github.com/gumyr/build123d
 [caddiff]: https://github.com/angel291592/caddiff
 [CaDoodle]: https://cadoodlecad.com
+[CADProps Viewer]: https://www.cadprops.com/desktop/
 [DeclaraCAD]: https://declaracad.com
 [FluidCAD]: https://github.com/Fluid-CAD/FluidCAD
 [FreeCAD]: https://www.freecad.org/

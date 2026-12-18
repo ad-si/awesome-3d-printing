@@ -98,6 +98,7 @@ A curated list of awesome 3D printing resources.
 [Lumi Industries]: https://3dsolutions.store/
 [MakerBot]: https://www.makerbot.com/
 [Makergear]: https://makergear.com/
+[MatterTape]: https://github.com/nazeeh111/MatterTape
 [Monoprice]: https://www.monoprice.com/pages/3d_printers
 [Mosaic]: https://mosaicmfg.com
 [Printcepts]: https://www.printcepts.com/
@@ -133,6 +134,7 @@ A curated list of awesome 3D printing resources.
 - [FluidCAD] - Browser based CAD tool that describes the 3D model
     with JavaScript. (open source)
 - [FreeCAD]
+- [MatterTape] - Compiles short A/B press histories into a passive printable mechanical recorder with a single-error-correcting readout (CAD and model checks included; physical tests pending).
 - [OpenSCAD] - 3D CAD tool that describes the 3D model with code. (open source)
 - [Onshape]
 - [OwlCAD] - Browser-based parametric CAD for 3D printing with a print check

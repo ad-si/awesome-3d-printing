@@ -140,6 +140,8 @@ A curated list of awesome 3D printing resources.
 - [Plasticity] - Solid and surface modeling desktop app. (commercial)
 - [Prompt2CAD] - Browser-based AI CAD tool that turns text prompts into parametric CAD models and exports STEP, DXF, STL, OBJ, and GLB. (freemium)
 - [Rhinoceros 3D] - CAD application software. (commercial)
+- [Sculta Studio] - Browser-based parametric modeling for 3D printing, with
+    local preview and STL, 3MF, and STEP export. (freemium)
 - [Shapr3D]
 - [SketchForge] - Browser based 3D modeling tool to shape, combine, refine,
     import, and export models. (open source)
@@ -168,6 +170,7 @@ A curated list of awesome 3D printing resources.
 [Plasticity]: https://www.plasticity.xyz/
 [Prompt2CAD]: https://prompt2cad.com
 [Rhinoceros 3D]: https://www.rhino3d.com
+[Sculta Studio]: https://sculta.org/
 [Shapr3D]: https://www.shapr3d.com/
 [SketchForge]: https://sketchforge3d.com
 [SolidCraft]: https://solidcraft.io

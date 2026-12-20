@@ -119,6 +119,7 @@ A curated list of awesome 3D printing resources.
 
 ## CAD Tools
 
+- [AI CAD Hub MCP] - Parametric CAD MCP server, CLI, and TypeScript library (`aicad-mcp` on npm) for watertight STL, exact B-rep STEP, and DXF export. (open source)
 - [AutoCAD] - 2D and 3D CAD design software. (commercial)
 - [Autodesk Fusion 360] - 3D CAD, CAM, and CAE tool for product design
     and manufacturing. (free for personal / non-commercial use)
@@ -152,6 +153,7 @@ A curated list of awesome 3D printing resources.
 - [Tinkercad] - Browser based free app for 3D design, electronics, and coding.
 - [Truck] - Rust based CAD Kernel.
 
+[AI CAD Hub MCP]: https://github.com/ACs-del/aicad-mcp
 [AutoCAD]: https://www.autodesk.com/products/autocad/overview
 [Autodesk Fusion 360]: https://www.autodesk.com/products/fusion-360/personal
 [Autodesk Inventor]: https://www.autodesk.com/products/inventor/

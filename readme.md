@@ -37,6 +37,7 @@ A curated list of awesome 3D printing resources.
 
 ## 3D Printer Brands
 
+- [3DPlotter.app] - Browser-based SVG and single-line text to G-code generator for turning 3D printers into pen plotters with dry-run presets.
 - [3D Systems] - 3D printers, print materials, on-demand parts services
     and digital design tools.
 - [Annex Engineering]
@@ -77,6 +78,7 @@ A curated list of awesome 3D printing resources.
 - [Ultimaker]
 - [VoronDesign] - Open source 3D printer designs.
 
+[3DPlotter.app]: https://3dplotter.app/
 [3D Systems]: https://www.3dsystems.com
 [Anycubic]: https://www.anycubic.com/
 [Annex Engineering]: https://github.com/Annex-Engineering

@@ -397,6 +397,7 @@ Self-Hostable:
 - [FilamentProfilesHub] - Database of community-verified print settings for any printer + filament combination.
 - [Filameter] - Filament Inventory Management.
 - [Filwiz] - AI-powered filament profile generator from TDS, multi-slicer export, inventory tracking, and print troubleshooting.
+- [Fix3DSTL] - Browser-based STL and 3MF preflight and mesh repair tool with Bambu AMS multicolor .3MF preservation, local Tinkercad <25MB decimation, thin-wall thickening, and an MIT-licensed Python preflight CLI.
 - [Free Universal Construction Kit] - A set of universal connectors to link together popular toy construction systems.
 - [gcode.ws] - Gcode analyzer.
 - [GCodex] - Free browser-based G-Code viewer, simulator and analyzer for CNC and 3D printing. No upload, no signup required.
@@ -425,6 +426,7 @@ Self-Hostable:
 [FilamentProfilesHub]: https://filamentprofileshub.com
 [Filameter]: https://filameter.com
 [Filwiz]: https://filwiz.com/
+[Fix3DSTL]: https://fix3dstl.com
 [Free Universal Construction Kit]: https://fffff.at/free-universal-construction-kit/
 [gcode.ws]: https://gcode.ws
 [GCodex]: https://gcodex.tech/

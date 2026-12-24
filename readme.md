@@ -391,6 +391,7 @@ Self-Hostable:
 - [3D Box Generator] - Webapp to generate STL files for boxes of custom size.
 - [3D MakerBench] - Browser-based generators for STL files such as lithophanes, cookie cutters, Gridfinity bins and gears.
 - [3D Print Estimation Studio] - Webapp to estimate 3D print time, filament weight, and material cost from 3D models.
+- [3D Print Pricing Calculator](https://3dprintpricingcalc.com/) - Free online calculator for 3D printing costs: drop an STL, 3MF or G-code file to estimate filament weight and print time, and add material, electricity, machine time, labor and marketplace fees to get a selling price.
 - [BotQueue] - Control your 3D printers over the internet.
 - [Clara.io] - Cloud-based 3D modeling, animation and rendering.
 - [Filament Price Tracker] - Tracks 3D printing filament prices and price history.

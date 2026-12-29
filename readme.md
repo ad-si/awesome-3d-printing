@@ -135,6 +135,9 @@ A curated list of awesome 3D printing resources.
 - [FreeCAD]
 - [OpenSCAD] - 3D CAD tool that describes the 3D model with code. (open source)
 - [Onshape]
+- [outprinted] - Local-first parametric CAD desktop app and MCP server where
+    coding agents write editable build123d Python with printability checks,
+    local MuJoCo physics and FEA (beta), and embedded OrcaSlicer. (open source)
 - [OwlCAD] - Browser-based parametric CAD for 3D printing with a print check
     and STL, 3MF, and STEP export. (freemium)
 - [Plasticity] - Solid and surface modeling desktop app. (commercial)
@@ -164,6 +167,7 @@ A curated list of awesome 3D printing resources.
 [FreeCAD]: https://www.freecad.org/
 [Onshape]: https://www.onshape.com/en/
 [OpenSCAD]: https://openscad.org
+[outprinted]: https://github.com/outprinted/outprinted
 [OwlCAD]: https://owlcad.com
 [Plasticity]: https://www.plasticity.xyz/
 [Prompt2CAD]: https://prompt2cad.com

@@ -340,6 +340,7 @@ Independent:
 - [Cults] - Find, share and sell 3D print files.
 - [Free3D] - Free and premium 3D models.
 - [GrabCAD]
+- [JewelModel] - Marketplace for jewelry 3D models in STL, 3DM, and OBJ, with free and paid files.
 - [MakerRepo] - Git-based platform to share and collaborate on parametric CAD models.
 - [MyMiniFactory] - 3D print files for tabletop gaming, toys, gadgets.
 - [Pinshape] - Find, share and sell 3D print files.
@@ -365,6 +366,7 @@ Self-Hostable:
 [Cults]: https://cults3d.com
 [Free3D]: https://free3d.com/
 [GrabCAD]: https://grabcad.com
+[JewelModel]: https://jewelmodel.net
 [MakerOnline]: https://www.makeronline.com/en/
 [MakeItReal]: https://makeitreal.eufymake.com/
 [MakerRoad]: https://www.makeroad.com/
